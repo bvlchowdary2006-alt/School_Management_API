@@ -63,6 +63,3 @@ The API will be available at `http://localhost:3000`.
 - `npm start` – Start the server
 - `npm run dev` – Start the server with nodemon for development
 - `npm run setup-db` – Populate the MySQL schema from `schema.sql`
-
-## License
-MIT
