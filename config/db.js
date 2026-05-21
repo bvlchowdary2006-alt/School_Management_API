@@ -5,7 +5,7 @@ import { createPool } from "mysql2/promise";
 const pool = createPool({
   host: process.env.DB_HOST || "localhost",
   user: process.env.DB_USER || "root",
-  password: process.env.DB_PASSWORD || "password",
+  password: process.env.DB_PASSWORD || "Nani-_-2003",
   database: process.env.DB_NAME || "school_management",
   port: process.env.DB_PORT || 3306,
   connectionLimit: 10, // Maximum number of connections at any time
